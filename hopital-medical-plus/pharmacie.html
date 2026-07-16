@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacie - Centre Hospitalier Medical Plus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">+</div>
+            <span>CH Médical Plus</span>
+        </a>
+        <nav class="nav-desktop">
+            <a href="index.html" >Accueil</a>
+            <a href="a-propos.html">A propos</a>
+            <div class="dropdown">
+                <a href="consultation.html">Services ▾</a>
+                <div class="dropdown-menu">
+                    <a href="consultation.html">Consultation</a>
+                    <a href="urgence.html">Urgence</a>
+                    <a href="chirurgie.html">Chirurgie</a>
+                    <a href="sonographie.html">Sonographie</a>
+                    <a href="pediatrie.html">Pediatrie</a>
+                    <a href="pharmacie.html">Pharmacie</a>
+                    <a href="laboratoire.html">Laboratoire</a>
+                    <a href="radiologie.html">Radiologie</a>
+                    <a href="orthophonie.html">Orthophonie</a>
+                    <a href="orthopedie.html">Orthopedie</a>
+                </div>
+            </div>
+            <a href="medecins.html">Medecins</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="actualites.html">Actualites</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button class="dark-mode-toggle" aria-label="Mode sombre">&#127769;</button>
+            <a href="rendez-vous.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">RDV</a>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</header>
+<nav class="nav-mobile">
+    <a href="index.html">Accueil</a>
+    <a href="a-propos.html">A propos</a>
+    <a href="#" class="mobile-menu-toggle">Services <span class="arrow">&#9660;</span></a>
+    <div class="mobile-submenu" style="display:none;">
+        <a href="consultation.html">Consultation</a>
+        <a href="urgence.html">Urgence</a>
+        <a href="chirurgie.html">Chirurgie</a>
+        <a href="sonographie.html">Sonographie</a>
+        <a href="pediatrie.html">Pediatrie</a>
+        <a href="pharmacie.html">Pharmacie</a>
+        <a href="laboratoire.html">Laboratoire</a>
+        <a href="radiologie.html">Radiologie</a>
+        <a href="orthophonie.html">Orthophonie</a>
+        <a href="orthopedie.html">Orthopedie</a>
+    </div>
+    <a href="medecins.html">Medecins</a>
+    <a href="galerie.html">Galerie</a>
+    <a href="actualites.html">Actualites</a>
+    <a href="contact.html">Contact</a>
+    <a href="rendez-vous.html">Rendez-vous</a>
+</nav>
+<div class="overlay"></div>
+<div class="page-content">
+
+<section class="page-banner">
+    <div class="banner-bg" style="background-image:url('img/infrastructures/reception.jpg');"></div>
+    <div class="banner-content">
+        <h1>Pharmacie</h1>
+        <div class="breadcrumb"><a href="index.html">Accueil</a> &#9654; <span>Pharmacie</span></div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="service-detail animate-on-scroll fade-up">
+            <div class="detail-image">
+                <img src="img/infrastructures/reception.jpg" alt="Pharmacie">
+            </div>
+            <div class="detail-content">
+                <h3>Accès Immediat aux Medicaments</h3>
+                <p>La pharmacie du Centre Hospitalier Medical Plus est un maillon essentiel de la chaine de soins. Nos pharmaciens diplomes assurent la dispensation des medicaments prescrits par nos medecins, avec un controle rigoureux des posologies et des interactions.</p>
+                <p>Nous disposons d'un stock important de medicaments couvrant toutes les therapeutic majeures. Notre systeme de gestion informatise permet un suivi en temps reel des stocks et des dates de peremption, garantissant la qualite et la securite de chaque medicament delivre.</p>
+                <ul><li>Pharmacie interne ouverte 7j/7</li>
+<li>Large gamme de medicaments</li>
+<li>Preparations pharmaceutiques</li>
+<li>Conseil pharmaceutique personnalise</li>
+<li>Suivi des interactions medicamenteuses</li>
+<li>Distribution aux patients hospitalises</li></ul>
+                <a href="rendez-vous.html" class="btn btn-primary">Prendre Rendez-vous</a>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Statistiques du service -->
+<section class="stats-section">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item"><div class="stat-icon">&#128138;</div><div class="stat-number" data-count="15" data-suffix="+">0</div><div class="stat-label">Medecins</div></div>
+            <div class="stat-item"><div class="stat-icon">&#128104;&#8205;&#9877;&#65039;</div><div class="stat-number" data-count="500" data-suffix="+">0</div><div class="stat-label">Patients/Mois</div></div>
+            <div class="stat-item"><div class="stat-icon">&#128197;</div><div class="stat-number" data-count="6" data-suffix="j/7">0</div><div class="stat-label">Disponibilite</div></div>
+            <div class="stat-item"><div class="stat-icon">&#11088;</div><div class="stat-number" data-count="97" data-suffix="%">0</div><div class="stat-label">Satisfaction</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Temoignages du service -->
+<section class="section-padding" style="background:var(--gray-100, #f8f9fa);">
+    <div class="container">
+        <div class="section-title"><h2>Temoignages</h2><p>Ce que disent nos patients sur le service de Pharmacie.</p></div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <div class="quote-icon">&#10078;</div>
+                <p class="testimonial-text">"Excellent service de pharmacie. L'equipe est professionnelle et les installations sont modernes. Je me sens en confiance."</p>
+                <div class="testimonial-author">
+                    <img src="img/equipe/patient-1.jpg" alt="Patient">
+                    <div class="author-info"><h4>Patient Satisfait</h4><span>Pharmacie</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <div class="quote-icon">&#10078;</div>
+                <p class="testimonial-text">"Je remercie toute l'equipe pour leur dedication et leur professionnalisme. Le suivi est impeccable et les resultats sont au rendez-vous."</p>
+                <div class="testimonial-author">
+                    <img src="img/equipe/patient-2.jpg" alt="Patient">
+                    <div class="author-info"><h4>Patient Reconnaissant</h4><span>Pharmacie</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <div class="logo-icon">+</div>
+                    CH Medical Plus
+                </div>
+                <p>Le Centre Hospitalier Medical Plus est un etablissement de sante de reference, offrant des soins medicaux de qualite superieure depuis plus de 40 ans au service de la population.</p>
+                <div class="footer-social">
+                    <a href="#">f</a><a href="#">in</a><a href="#">tw</a><a href="#">yt</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="consultation.html">Consultation</a>
+                <a href="urgence.html">Urgence</a>
+                <a href="chirurgie.html">Chirurgie</a>
+                <a href="pediatrie.html">Pediatrie</a>
+                <a href="laboratoire.html">Laboratoire</a>
+                <a href="radiologie.html">Radiologie</a>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="a-propos.html">A propos</a>
+                <a href="medecins.html">Nos Medecins</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="actualites.html">Actualites</a>
+                <a href="rendez-vous.html">Rendez-vous</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128205;</div>
+                    <p>Rue 90 Boulvard,Cap-Haitien,Haiti</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128222;</div>
+                    <p>+509 5560-6276 / +509 3267-9384/3335-8541</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#9993;</div>
+                    <p>info@chmedicalplus.ht</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128336;</div>
+                    <p>Lun-Sam : 7h00 - 20h00<br>Urgences : 24h/24</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Centre Hospitalier Medical Plus. Tous droits reserves.
+        </div>
+    </div>
+</footer>
+<button class="back-to-top" aria-label="Retour en haut">&#9650;</button>
+<div class="gallery-modal">
+    <button class="modal-close">&times;</button>
+    <img src="" alt="Image agrandie">
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/dark-mode.js"></script>
+<script src="js/appointment.js"></script>
+</body>
+</html>

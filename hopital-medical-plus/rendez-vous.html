@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendez-vous - Centre Hospitalier Medical Plus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">+</div>
+            <span>CH Médical Plus</span>
+        </a>
+        <nav class="nav-desktop">
+            <a href="index.html" >Accueil</a>
+            <a href="a-propos.html">A propos</a>
+            <div class="dropdown">
+                <a href="consultation.html">Services ▾</a>
+                <div class="dropdown-menu">
+                    <a href="consultation.html">Consultation</a>
+                    <a href="urgence.html">Urgence</a>
+                    <a href="chirurgie.html">Chirurgie</a>
+                    <a href="sonographie.html">Sonographie</a>
+                    <a href="pediatrie.html">Pediatrie</a>
+                    <a href="pharmacie.html">Pharmacie</a>
+                    <a href="laboratoire.html">Laboratoire</a>
+                    <a href="radiologie.html">Radiologie</a>
+                    <a href="orthophonie.html">Orthophonie</a>
+                    <a href="orthopedie.html">Orthopedie</a>
+                </div>
+            </div>
+            <a href="medecins.html">Medecins</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="actualites.html">Actualites</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button class="dark-mode-toggle" aria-label="Mode sombre">&#127769;</button>
+            <a href="rendez-vous.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">RDV</a>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</header>
+<nav class="nav-mobile">
+    <a href="index.html">Accueil</a>
+    <a href="a-propos.html">A propos</a>
+    <a href="#" class="mobile-menu-toggle">Services <span class="arrow">&#9660;</span></a>
+    <div class="mobile-submenu" style="display:none;">
+        <a href="consultation.html">Consultation</a>
+        <a href="urgence.html">Urgence</a>
+        <a href="chirurgie.html">Chirurgie</a>
+        <a href="sonographie.html">Sonographie</a>
+        <a href="pediatrie.html">Pediatrie</a>
+        <a href="pharmacie.html">Pharmacie</a>
+        <a href="laboratoire.html">Laboratoire</a>
+        <a href="radiologie.html">Radiologie</a>
+        <a href="orthophonie.html">Orthophonie</a>
+        <a href="orthopedie.html">Orthopedie</a>
+    </div>
+    <a href="medecins.html">Medecins</a>
+    <a href="galerie.html">Galerie</a>
+    <a href="actualites.html">Actualites</a>
+    <a href="contact.html">Contact</a>
+    <a href="rendez-vous.html">Rendez-vous</a>
+</nav>
+<div class="overlay"></div>
+<div class="page-content">
+
+<section class="page-banner">
+    <div class="banner-bg" style="background-image:url('img/infrastructures/salle-consultation.jpg');"></div>
+    <div class="banner-content">
+        <h1>Prendre Rendez-vous</h1>
+        <div class="breadcrumb"><a href="index.html">Accueil</a> &#9654; <span>Rendez-vous</span></div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="section-title animate-on-scroll fade-up">
+            <h2>Reservez Votre Creneau</h2>
+            <p>Remplissez le formulaire ci-dessous pour prendre rendez-vous en ligne. C'est simple et rapide.</p>
+        </div>
+
+        <!-- Indicateurs d'etapes -->
+        <div class="appointment-steps animate-on-scroll fade-up">
+            <div class="step-item active"><span class="step-number">1</span> Informations</div>
+            <div class="step-connector"></div>
+            <div class="step-item"><span class="step-number">2</span> Medecin & Date</div>
+            <div class="step-connector"></div>
+            <div class="step-item"><span class="step-number">3</span> Confirmation</div>
+        </div>
+
+        <form id="appointmentForm" style="max-width:700px;margin:0 auto;">
+            <!-- Etape 1 : Informations patient -->
+            <div id="step1" class="form-step">
+                <h3 style="margin-bottom:25px;color:var(--dark);">Vos Informations</h3>
+                <div class="form-group">
+                    <label for="patientName">Nom complet *</label>
+                    <input type="text" id="patientName" placeholder="Votre nom complet" required>
+                </div>
+                <div class="form-group">
+                    <label for="patientPhone">Telephone *</label>
+                    <input type="tel" id="patientPhone" placeholder="+509 XXXX-XXXX" required>
+                </div>
+                <div class="form-group">
+                    <label for="patientEmail">Email</label>
+                    <input type="email" id="patientEmail" placeholder="votre@email.com">
+                </div>
+                <button type="button" class="btn btn-primary btn-next-step" data-to="2">Suivant &#8594;</button>
+            </div>
+
+            <!-- Etape 2 : Choix medecin et date -->
+            <div id="step2" class="form-step" style="display:none;">
+                <h3 style="margin-bottom:25px;color:var(--dark);">Choisissez Votre Medecin et Creneau</h3>
+                <div class="form-group">
+                    <label for="doctorSelect">Medecin *</label>
+                    <select id="doctorSelect" required>
+                        <option value="">-- Selectionnez un medecin --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="appointmentDate">Date souhaitee *</label>
+                    <input type="date" id="appointmentDate" required>
+                </div>
+                <div class="form-group">
+                    <label>Creneau horaire *</label>
+                    <div id="timeSlotsContainer" class="time-slots"></div>
+                    <input type="hidden" id="selectedTime">
+                </div>
+                <div style="display:flex;gap:10px;">
+                    <button type="button" class="btn btn-secondary btn-prev-step">&#8592; Precedent</button>
+                    <button type="button" class="btn btn-primary btn-next-step" data-to="3">Suivant &#8594;</button>
+                </div>
+            </div>
+
+            <!-- Etape 3 : Motif et confirmation -->
+            <div id="step3" class="form-step" style="display:none;">
+                <h3 style="margin-bottom:25px;color:var(--dark);">Motif de Consultation</h3>
+                <div class="form-group">
+                    <label for="appointmentReason">Motif de votre visite *</label>
+                    <textarea id="appointmentReason" rows="4" placeholder="Decrivez brievement la raison de votre consultation..." required></textarea>
+                </div>
+                <div style="display:flex;gap:10px;">
+                    <button type="button" class="btn btn-secondary btn-prev-step">&#8592; Precedent</button>
+                    <button type="submit" class="btn btn-success">Confirmer le Rendez-vous</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+</div>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <div class="logo-icon">+</div>
+                    CH Medical Plus
+                </div>
+                <p>Le Centre Hospitalier Medical Plus est un etablissement de sante de reference, offrant des soins medicaux de qualite superieure depuis plus de 40 ans au service de la population.</p>
+                <div class="footer-social">
+                    <a href="#">f</a><a href="#">in</a><a href="#">tw</a><a href="#">yt</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="consultation.html">Consultation</a>
+                <a href="urgence.html">Urgence</a>
+                <a href="chirurgie.html">Chirurgie</a>
+                <a href="pediatrie.html">Pediatrie</a>
+                <a href="laboratoire.html">Laboratoire</a>
+                <a href="radiologie.html">Radiologie</a>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="a-propos.html">A propos</a>
+                <a href="medecins.html">Nos Medecins</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="actualites.html">Actualites</a>
+                <a href="rendez-vous.html">Rendez-vous</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128205;</div>
+                    <p>123 Rue de la Sante, Port-au-Prince, Haiti</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128222;</div>
+                    <p>+509 2812-3456 / +509 3712-7890</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#9993;</div>
+                    <p>info@chmedicalplus.ht</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128336;</div>
+                    <p>Lun-Sam : 7h00 - 20h00<br>Urgences : 24h/24</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Centre Hospitalier Medical Plus. Tous droits reserves.
+        </div>
+    </div>
+</footer>
+<button class="back-to-top" aria-label="Retour en haut">&#9650;</button>
+<div class="gallery-modal">
+    <button class="modal-close">&times;</button>
+    <img src="" alt="Image agrandie">
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/dark-mode.js"></script>
+<script src="js/appointment.js"></script>
+</body>
+</html>

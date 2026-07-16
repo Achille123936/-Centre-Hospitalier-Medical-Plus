@@ -1,0 +1,162 @@
+/* ============================================
+   CENTRE HOSPITALIER MÉDICAL PLUS
+   Mode sombre
+   ============================================ */
+
+body.dark-mode {
+    --dark: #e9ecef;
+    --dark-2: #dee2e6;
+    --gray-100: #1a1a2e;
+    --gray-200: #252547;
+    --gray-300: #2d2d50;
+    --gray-400: #3a3a5c;
+    --gray-500: #8888a8;
+    --gray-600: #a0a0b8;
+    --gray-700: #c0c0d0;
+    --gray-800: #e0e0e8;
+    --gray-900: #f0f0f5;
+    --white: #12121f;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+    --shadow-xl: 0 16px 48px rgba(0,0,0,0.6);
+}
+
+body.dark-mode {
+    background-color: #12121f;
+    color: #e0e0e8;
+}
+
+/* Header en mode sombre */
+body.dark-mode .header {
+    background: rgba(18, 18, 31, 0.95);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+body.dark-mode .logo span {
+    color: #e0e0e8;
+}
+
+body.dark-mode .nav-desktop a {
+    color: #a0a0b8;
+}
+
+body.dark-mode .nav-desktop a:hover,
+body.dark-mode .nav-desktop a.active {
+    color: #3d8bfd;
+    background: rgba(61, 139, 253, 0.1);
+}
+
+body.dark-mode .hamburger span {
+    background: #e0e0e8;
+}
+
+body.dark-mode .nav-mobile {
+    background: #1a1a2e;
+}
+
+body.dark-mode .nav-mobile a {
+    color: #e0e0e8;
+    border-bottom-color: rgba(255,255,255,0.1);
+}
+
+/* Cartes en mode sombre */
+body.dark-mode .service-card,
+body.dark-mode .testimonial-card,
+body.dark-mode .team-card,
+body.dark-mode .news-card,
+body.dark-mode .equipment-card,
+body.dark-mode .value-card,
+body.dark-mode .timeline-item .timeline-content {
+    background: #1a1a2e;
+    border-color: rgba(255,255,255,0.08);
+}
+
+body.dark-mode .service-card .card-body h3,
+body.dark-mode .testimonial-card .testimonial-author .author-info h4,
+body.dark-mode .team-card .team-info h3,
+body.dark-mode .news-card .news-body h3,
+body.dark-mode .equipment-card .equip-body h3,
+body.dark-mode .value-card h3,
+body.dark-mode .timeline-item .timeline-content h3,
+body.dark-mode .section-title h2,
+body.dark-mode .service-detail .detail-content h3,
+body.dark-mode .about-image-text .about-text h3 {
+    color: #e0e0e8;
+}
+
+body.dark-mode .service-card .card-body p,
+body.dark-mode .testimonial-card .testimonial-text,
+body.dark-mode .news-card .news-body p,
+body.dark-mode .equipment-card .equip-body p,
+body.dark-mode .value-card p,
+body.dark-mode .section-title p,
+body.dark-mode .service-detail .detail-content p,
+body.dark-mode .about-image-text .about-text p,
+body.dark-mode .timeline-item .timeline-content p {
+    color: #a0a0b8;
+}
+
+body.dark-mode .service-detail .detail-content ul li {
+    color: #c0c0d0;
+}
+
+body.dark-mode .equipment-card .equip-image {
+    background: #252547;
+}
+
+/* Formulaire en mode sombre */
+body.dark-mode .form-group input,
+body.dark-mode .form-group select,
+body.dark-mode .form-group textarea {
+    background: #1a1a2e;
+    border-color: #3a3a5c;
+    color: #e0e0e8;
+}
+
+body.dark-mode .form-group label {
+    color: #e0e0e8;
+}
+
+/* Filtres galerie */
+body.dark-mode .gallery-filter-btn {
+    border-color: #3a3a5c;
+    color: #a0a0b8;
+}
+
+body.dark-mode .time-slot {
+    border-color: #3a3a5c;
+    color: #a0a0b8;
+}
+
+body.dark-mode .step-item {
+    background: #1a1a2e;
+    color: #8888a8;
+}
+
+/* Scrollbar en mode sombre */
+body.dark-mode ::-webkit-scrollbar-track {
+    background: #1a1a2e;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+    background: #3a3a5c;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: #4a4a6c;
+}
+
+/* Footer - déjà sombre, ajustements subtils */
+body.dark-mode .footer {
+    background: #0a0a15;
+}
+
+body.dark-mode .footer-about .footer-logo {
+    color: #e0e0e8;
+}
+
+/* Transition fluide vers le mode sombre */
+body.dark-mode * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
