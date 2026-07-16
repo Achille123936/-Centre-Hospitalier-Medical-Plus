@@ -1,0 +1,248 @@
+/* ============================================
+   CENTRE HOSPITALIER MÉDICAL PLUS
+   Styles responsives
+   ============================================ */
+
+/* --- Tablette (max 1024px) --- */
+@media (max-width: 1024px) {
+    .nav-desktop {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-mobile {
+        display: block;
+    }
+
+    .hero-slide .slide-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-detail {
+        grid-template-columns: 1fr;
+    }
+
+    .service-detail:nth-child(even) {
+        direction: ltr;
+    }
+
+    .about-image-text {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item {
+        padding-right: 0;
+        padding-left: 60px;
+        justify-content: flex-start;
+    }
+
+    .timeline-item:nth-child(even) {
+        padding-left: 60px;
+    }
+
+    .timeline-item .timeline-dot {
+        left: 20px;
+    }
+
+    .appointment-steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step-connector {
+        width: 2px;
+        height: 30px;
+    }
+}
+
+/* --- Tablette petite (max 768px) --- */
+@media (max-width: 768px) {
+    :root {
+        --header-height: 70px;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .page-banner {
+        height: 280px;
+    }
+
+    .page-banner h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-slider {
+        min-height: 500px;
+    }
+
+    .hero-slide .slide-content {
+        padding: 0 20px;
+    }
+
+    .hero-slide .slide-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-slide .slide-content p {
+        font-size: 1rem;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .infra-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .equipment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .video-section {
+        height: 300px;
+    }
+
+    .slider-arrows {
+        display: none;
+    }
+}
+
+/* --- Mobile (max 480px) --- */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .section-padding {
+        padding: 40px 0;
+    }
+
+    .section-title h2 {
+        font-size: 1.6rem;
+    }
+
+    .section-title p {
+        font-size: 0.95rem;
+    }
+
+    .hero-slide .slide-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-slide .slide-content .btn-group {
+        flex-direction: column;
+    }
+
+    .hero-slide .slide-content .btn {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat-item .stat-number {
+        font-size: 2.2rem;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .team-card .team-photo {
+        height: 200px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .time-slots {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact-info-card {
+        padding: 25px;
+    }
+
+    .nav-mobile {
+        width: 100%;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+/* --- Grand écran (min 1400px) --- */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+
+    .hero-slide .slide-content h1 {
+        font-size: 4rem;
+    }
+}
