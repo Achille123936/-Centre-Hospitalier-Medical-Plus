@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Centre Hospitalier Medical Plus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/dark-mode.css">
+    
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">+</div>
+            <span>CH Médical Plus</span>
+        </a>
+        <nav class="nav-desktop">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="a-propos.html">A propos</a>
+            <div class="dropdown">
+                <a href="consultation.html">Services ▾</a>
+                <div class="dropdown-menu">
+                    <a href="consultation.html">Consultation</a>
+                    <a href="urgence.html">Urgence</a>
+                    <a href="chirurgie.html">Chirurgie</a>
+                    <a href="sonographie.html">Sonographie</a>
+                    <a href="pediatrie.html">Pediatrie</a>
+                    <a href="pharmacie.html">Pharmacie</a>
+                    <a href="laboratoire.html">Laboratoire</a>
+                    <a href="radiologie.html">Radiologie</a>
+                    <a href="orthophonie.html">Orthophonie</a>
+                    <a href="orthopedie.html">Orthopedie</a>
+                </div>
+            </div>
+            <a href="medecins.html">Medecins</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="actualites.html">Actualites</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button class="dark-mode-toggle" aria-label="Mode sombre">&#127769;</button>
+            <a href="rendez-vous.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">RDV</a>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</header>
+<nav class="nav-mobile">
+    <a href="index.html">Accueil</a>
+    <a href="a-propos.html">A propos</a>
+    <a href="#" class="mobile-menu-toggle">Services <span class="arrow">&#9660;</span></a>
+    <div class="mobile-submenu" style="display:none;">
+        <a href="consultation.html">Consultation</a>
+        <a href="urgence.html">Urgence</a>
+        <a href="chirurgie.html">Chirurgie</a>
+        <a href="sonographie.html">Sonographie</a>
+        <a href="pediatrie.html">Pediatrie</a>
+        <a href="pharmacie.html">Pharmacie</a>
+        <a href="laboratoire.html">Laboratoire</a>
+        <a href="radiologie.html">Radiologie</a>
+        <a href="orthophonie.html">Orthophonie</a>
+        <a href="orthopedie.html">Orthopedie</a>
+    </div>
+    <a href="medecins.html">Medecins</a>
+    <a href="galerie.html">Galerie</a>
+    <a href="actualites.html">Actualites</a>
+    <a href="contact.html">Contact</a>
+    <a href="rendez-vous.html">Rendez-vous</a>
+</nav>
+<div class="overlay"></div>
+<div class="page-content">
+
+<!-- Slider d'accueil -->
+<section class="hero-slider">
+    <div class="hero-slide active">
+        <div class="slide-bg" style="background-image:url('img/infrastructures/batiment-principal.jpg')"></div>
+        <div class="slide-content">
+            <span class="badge">Bienvenue</span>
+            <h1>Votre Sante, Notre Priorite Absolue</h1>
+            <p>Le Centre Hospitalier Medical Plus vous offre des soins medicaux de qualite superieure avec une equipe dediee et des equipements de pointe.</p>
+            <div class="btn-group">
+                <a href="rendez-vous.html" class="btn btn-primary">Prendre Rendez-vous</a>
+                <a href="a-propos.html" class="btn btn-secondary" style="color:white;border-color:white;">Decouvrir</a>
+            </div>
+        </div>
+    </div>
+    <div class="hero-slide">
+        <div class="slide-bg" style="background-image:url('img/infrastructures/hopital-presentation.jpg')"></div>
+        <div class="slide-content">
+            <span class="badge">Excellence</span>
+            <h1>Une Equipe Medicale de Premier Plan</h1>
+            <p>Nos medecins specialises et notre personnel soignant sont a votre ecoute pour vous accompagner dans votre parcours de sante avec professionnalisme et humanite.</p>
+            <div class="btn-group">
+                <a href="medecins.html" class="btn btn-primary">Nos Medecins</a>
+                <a href="contact.html" class="btn btn-secondary" style="color:white;border-color:white;">Contactez-nous</a>
+            </div>
+        </div>
+    </div>
+    <div class="hero-slide">
+        <div class="slide-bg" style="background-image:url('img/infrastructures/reception.jpg')"></div>
+        <div class="slide-content">
+            <span class="badge">Innovation</span>
+            <h1>Technologie Medicale de Pointe</h1>
+            <p>Investissez dans votre sante avec des equipements modernes : scanner, IRM, echographie haute resolution et un laboratoire d'analyses complet.</p>
+            <div class="btn-group">
+                <a href="galerie.html" class="btn btn-primary">Visiter la Galerie</a>
+                <a href="a-propos.html" class="btn btn-secondary" style="color:white;border-color:white;">Nos Infrastructures</a>
+            </div>
+        </div>
+    </div>
+    <div class="hero-slide">
+        <div class="slide-bg" style="background-image:url('img/galerie/galerie-01.jpg')"></div>
+        <div class="slide-content">
+            <span class="badge">Confiance</span>
+            <h1>Plus de 40 Ans au Service de la Sante</h1>
+            <p>Depuis sa fondation, notre hopital a soigne des milliers de patients avec succes, gagnant la confiance de toute la communaute grace a notre engagement envers l'excellence medicale.</p>
+            <div class="btn-group">
+                <a href="actualites.html" class="btn btn-primary">Actualites</a>
+                <a href="contact.html" class="btn btn-secondary" style="color:white;border-color:white;">Nous Ecrire</a>
+            </div>
+        </div>
+    </div>
+    <div class="slider-arrows">
+        <button class="slider-arrow prev">&#10094;</button>
+        <button class="slider-arrow next">&#10095;</button>
+    </div>
+    <div class="slider-controls">
+        <button class="slider-dot active" data-slide="0"></button>
+        <button class="slider-dot" data-slide="1"></button>
+        <button class="slider-dot" data-slide="2"></button>
+        <button class="slider-dot" data-slide="3"></button>
+    </div>
+    <div style="position:absolute;bottom:0;left:0;right:0;height:4px;background:rgba(255,255,255,0.2);">
+        <div class="slider-progress-bar" style="height:100%;width:25%;background:#06d6a0;transition:width 0.3s ease;"></div>
+    </div>
+</section>
+
+<!-- Nos Services -->
+<section class="section-padding">
+    <div class="container">
+        <div class="section-title animate-on-scroll fade-up">
+            <h2>Nos Services Medicaux</h2>
+            <p>Nous offrons une gamme complete de soins medicaux pour repondre a tous vos besoins de sante.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card animate-on-scroll fade-up stagger-1">
+                <div class="card-image">
+                    <img src="img/services/consultation.jpg" alt="Consultation" loading="lazy">
+                    <span class="card-badge">Populaire</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#129658;</div>
+                    <h3>Consultation</h3>
+                    <p>Des consultations generales et specialisees assurees par des medecins experimentes pour un diagnostic precis et un traitement adapte.</p>
+                    <a href="consultation.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up stagger-2">
+                <div class="card-image">
+                    <img src="img/services/urgence.jpg" alt="Urgence" loading="lazy">
+                    <span class="card-badge">24h/24</span>
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#128657;</div>
+                    <h3>Urgence</h3>
+                    <p>Notre service d'urgence est ouvert 24 heures sur 24, 7 jours sur 7, avec une equipe qualifiee pour intervenir rapidement.</p>
+                    <a href="urgence.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up stagger-3">
+                <div class="card-image">
+                    <img src="img/infrastructures/salle-consultation.jpg" alt="Chirurgie" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#128296;</div>
+                    <h3>Chirurgie</h3>
+                    <p>Des interventions chirurgicales realisees dans nos blocs operatoires modernes par des chirurgiens hautement qualifies.</p>
+                    <a href="chirurgie.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up stagger-4">
+                <div class="card-image">
+                    <img src="img/infrastructures/equipement.jpg" alt="Sonographie" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#128225;</div>
+                    <h3>Sonographie</h3>
+                    <p>Des examens echographiques de haute precision pour un diagnostic fiable et non invasif, tous ages confondus.</p>
+                    <a href="sonographie.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up stagger-5">
+                <div class="card-image">
+                    <img src="img/services/pediatrie.jpg" alt="Pediatrie" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#128118;</div>
+                    <h3>Pediatrie</h3>
+                    <p>Des soins speciaux pour vos enfants dans un environnement chaleureux et rassurant, avec des pediatres compassionnels.</p>
+                    <a href="pediatrie.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up stagger-6">
+                <div class="card-image">
+                    <img src="img/infrastructures/equipement.jpg" alt="Laboratoire" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#129514;</div>
+                    <h3>Laboratoire</h3>
+                    <p>Un laboratoire d'analyses medicales complet avec des resultats rapides et fiables pour un suivi optimal de votre sante.</p>
+                    <a href="laboratoire.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up">
+                <div class="card-image">
+                    <img src="img/infrastructures/equipement.jpg" alt="Radiologie" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#9762;</div>
+                    <h3>Radiologie</h3>
+                    <p>Des examens radiologiques avances comprenant la radiographie standard, le scanner et l'IRM pour un diagnostic complet.</p>
+                    <a href="radiologie.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up">
+                <div class="card-image">
+                    <img src="img/infrastructures/reception.jpg" alt="Pharmacie" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#128138;</div>
+                    <h3>Pharmacie</h3>
+                    <p>Notre pharmacie interne vous garantit un acces immediat aux medicaments prescrits, avec des pharmaciens a votre ecoute.</p>
+                    <a href="pharmacie.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-up">
+                <div class="card-image">
+                    <img src="img/infrastructures/salle-consultation.jpg" alt="Orthopedie" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">&#129460;</div>
+                    <h3>Orthopedie</h3>
+                    <p>Traitement des pathologies osseuses et articulaires avec des techniques modernes de reeducation et de chirurgie orthopedique.</p>
+                    <a href="orthopedie.html" class="card-link">En savoir plus &#8594;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Statistiques -->
+<section class="stats-section">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item animate-on-scroll zoom-in">
+                <div class="stat-icon">&#127973;</div>
+                <div class="stat-number" data-count="40" data-suffix="+">0</div>
+                <div class="stat-label">Annees d'Experience</div>
+            </div>
+            <div class="stat-item animate-on-scroll zoom-in">
+                <div class="stat-icon">&#128104;&#8205;&#9877;&#65039;</div>
+                <div class="stat-number" data-count="85" data-suffix="+">0</div>
+                <div class="stat-label">Medecins Specialises</div>
+            </div>
+            <div class="stat-item animate-on-scroll zoom-in">
+                <div class="stat-icon">&#128104;&#8205;&#9877;&#65039;</div>
+                <div class="stat-number" data-count="50000" data-suffix="+">0</div>
+                <div class="stat-label">Patients Soignes</div>
+            </div>
+            <div class="stat-item animate-on-scroll zoom-in">
+                <div class="stat-icon">&#11088;</div>
+                <div class="stat-number" data-count="98" data-suffix="%">0</div>
+                <div class="stat-label">Taux de Satisfaction</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pourquoi nous choisir -->
+<section class="section-padding">
+    <div class="container">
+        <div class="section-title animate-on-scroll fade-up">
+            <h2>Pourquoi Nous Choisir ?</h2>
+            <p>Des raisons solides de faire confiance au Centre Hospitalier Medical Plus pour votre sante.</p>
+        </div>
+        <div class="values-grid">
+            <div class="value-card animate-on-scroll fade-up stagger-1">
+                <div class="value-icon">&#128161;</div>
+                <h3>Expertise Medicale</h3>
+                <p>Notre equipe de medecins specialises cumule des decennies d'experience dans tous les domaines de la medecine moderne, assurant des diagnostics precis et des traitements efficaces.</p>
+            </div>
+            <div class="value-card animate-on-scroll fade-up stagger-2">
+                <div class="value-icon">&#128300;</div>
+                <h3>Equipements Modernes</h3>
+                <p>Nous investissons continuellement dans des technologies de pointe pour offrir a nos patients les meilleurs soins possibles, avec des equipements a la pointe de l'innovation.</p>
+            </div>
+            <div class="value-card animate-on-scroll fade-up stagger-3">
+                <div class="value-icon">&#128147;</div>
+                <h3>Soins Humanises</h3>
+                <p>Chaque patient est traite avec dignite, respect et compassion. Nous croyons que les soins medicaux de qualite doivent s'accompagner d'une prise en charge humaine.</p>
+            </div>
+            <div class="value-card animate-on-scroll fade-up stagger-4">
+                <div class="value-icon">&#128337;</div>
+                <h3>Disponibilite 24h/24</h3>
+                <p>Notre service d'urgence fonctionne jour et nuit, et nos consultations sont disponibles six jours sur sept pour repondre a vos besoins de sante a tout moment.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Temoignages -->
+<section class="section-padding" style="background:var(--gray-100, #f8f9fa);">
+    <div class="container">
+        <div class="section-title animate-on-scroll fade-up">
+            <h2>Temoignages de Nos Patients</h2>
+            <p>Decouvrez ce que nos patients disent de leur experience au Centre Hospitalier Medical Plus.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll fade-up stagger-1">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <div class="quote-icon">&#10078;</div>
+                <p class="testimonial-text">"Un hopital exceptionnel ! L'equipe medicale est tres professionnelle et accueillante. J'ai ete pris en charge rapidement et le suivi a ete impeccable. Je recommande vivement cet etablissement."</p>
+                <div class="testimonial-author">
+                    <img src="img/equipe/patient-1.jpg" alt="Jean M.">
+                    <div class="author-info">
+                        <h4>Jean Michel</h4>
+                        <span>Patient - Consultation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card animate-on-scroll fade-up stagger-2">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <div class="quote-icon">&#10078;</div>
+                <p class="testimonial-text">"Grace a l'equipe de pediatrie, mon fils a recu des soins remarquables. L'environnement est adapte aux enfants et les medecins sont tres patients et attentifs. Merci infiniment !"</p>
+                <div class="testimonial-author">
+                    <img src="img/equipe/patient-2.jpg" alt="Marie C.">
+                    <div class="author-info">
+                        <h4>Marie Claire</h4>
+                        <span>Mere de patient - Pediatrie</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card animate-on-scroll fade-up stagger-3">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                <div class="quote-icon">&#10078;</div>
+                <p class="testimonial-text">"Le service de chirurgie est d'un niveau excellent. Le Dr. Louis m'a explique chaque etape de l'intervention avec beaucoup de clarte. La recuperation s'est tres bien passee."</p>
+                <div class="testimonial-author">
+                    <img src="img/equipe/patient-3.jpg" alt="Andre P.">
+                    <div class="author-info">
+                        <h4>Andre Pierre</h4>
+                        <span>Patient - Chirurgie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Appel a l'action -->
+<section style="padding:80px 0; background:linear-gradient(135deg,#0d6efd,#1a1a2e); text-align:center; color:white;">
+    <div class="container">
+        <h2 class="animate-on-scroll fade-up" style="font-size:2.5rem; margin-bottom:15px;">Besoin d'un Rendez-vous ?</h2>
+        <p class="animate-on-scroll fade-up" style="font-size:1.1rem; opacity:0.9; margin-bottom:30px; max-width:600px; margin-left:auto; margin-right:auto;">Prenez rendez-vous en ligne en quelques clics ou contactez-nous directement. Notre equipe est a votre disposition.</p>
+        <div class="animate-on-scroll fade-up" style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+            <a href="rendez-vous.html" class="btn btn-success">Prendre Rendez-vous</a>
+            <a href="contact.html" class="btn btn-secondary" style="color:white; border-color:white;">Nous Contacter</a>
+        </div>
+    </div>
+</section>
+
+</div>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <div class="logo-icon">+</div>
+                    CH Medical Plus
+                </div>
+                <p>Le Centre Hospitalier Medical Plus est un etablissement de sante de reference, offrant des soins medicaux de qualite superieure depuis plus de 40 ans au service de la population.</p>
+                <div class="footer-social">
+                    <a href="#">f</a><a href="#">in</a><a href="#">tw</a><a href="#">yt</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="consultation.html">Consultation</a>
+                <a href="urgence.html">Urgence</a>
+                <a href="chirurgie.html">Chirurgie</a>
+                <a href="pediatrie.html">Pediatrie</a>
+                <a href="laboratoire.html">Laboratoire</a>
+                <a href="radiologie.html">Radiologie</a>
+            </div>
+            <div class="footer-col">
+                <h4>Liens Rapides</h4>
+                <a href="a-propos.html">A propos</a>
+                <a href="medecins.html">Nos Medecins</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="actualites.html">Actualites</a>
+                <a href="rendez-vous.html">Rendez-vous</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128205;</div>
+                    <p>123 Rue de la Sante, Port-au-Prince, Haiti</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128222;</div>
+                    <p>+509 2812-3456 / +509 3712-7890</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#9993;</div>
+                    <p>info@chmedicalplus.ht</p>
+                </div>
+                <div class="footer-contact-item">
+                    <div class="icon">&#128336;</div>
+                    <p>Lun-Sam : 7h00 - 20h00<br>Urgences : 24h/24</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2024 Centre Hospitalier Medical Plus. Tous droits reserves.
+        </div>
+    </div>
+</footer>
+<button class="back-to-top" aria-label="Retour en haut">&#9650;</button>
+<div class="gallery-modal">
+    <button class="modal-close">&times;</button>
+    <img src="" alt="Image agrandie">
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/dark-mode.js"></script>
+<script src="js/appointment.js"></script>
+</body>
+</html>
